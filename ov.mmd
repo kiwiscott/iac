@@ -1,0 +1,11 @@
+flowchart TD
+    HLDD[HLDD<br/>High-Level Design Document<br/><i>Service vision, scope, logical architecture</i>] --> DDD[DDD / LLD<br/>Detailed Design Document<br/><i>Implementation & operational detail</i>]
+    DDD --> Addenda[Vendor Addenda<br/><i>Vendor-specific patterns & compliance</i>]
+    DDD --> ADRs[ADRs<br/>Architecture Decision Records<br/><i>Rationale for key choices</i>]
+    Addenda --> Audit[Audit & Assurance Pack<br/><i>Evidence of controls, testing, oversight</i>]
+    ADRs --> Audit
+    HLDD --> RACI[RACI Cover Doc<br/><i>Accountability & review processes</i>]
+    DDD --> RACI
+    Addenda --> RACI
+    ADRs --> RACI
+    Audit --> RACI
